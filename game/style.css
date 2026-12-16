@@ -1,0 +1,10 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b1026;color:#eef1ff;font-family:Georgia,'Times New Roman',serif}
+.frame{max-width:1320px;margin:0 auto;padding:18px 20px 26px}
+.masthead{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;margin-bottom:12px}
+.masthead h1{margin:0;font-size:34px;letter-spacing:.04em;color:#ffd98a}
+.masthead p{margin:0;color:#b9c2e8;font-style:italic}
+#stage{border:1px solid #2c3560;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);background:#101736}
+#stage canvas{display:block;width:100%;height:auto}
+.controls{display:flex;gap:26px;flex-wrap:wrap;margin-top:12px;color:#9aa6d8;font-size:14px}
+.controls b{color:#ffd98a}
